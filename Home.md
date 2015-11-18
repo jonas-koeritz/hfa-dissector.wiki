@@ -24,8 +24,8 @@
 * [ ] `0x4d` _Unknown_
 * [ ] `0x53` _Unknown_
 * [ ] `0x54` Audio hardware control (Earpiece, speaker, etc.)
-* [ ] `0x58` Start tone-generation
-* [ ] `0x59` Stop tone-generation
+* [X] `0x58` Start tone-generation
+* [X] `0x59` Stop tone-generation
 * [X] `0x5b` Set ringer volume
 * [ ] `0x5c` _Unknown_
 * [X] `0x5e` Create menu
