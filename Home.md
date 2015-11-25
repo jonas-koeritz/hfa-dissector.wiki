@@ -16,6 +16,7 @@
 * [X] `0x42` Hookswitch on-hook
 * [X] `0x43` Set display
 * [ ] `0x46` _Unknown_
+* [X] `0x47` Set contrast
 * [ ] `0x48` _Unknown_
 * [ ] `0x49` _Unknown_
 * [ ] `0x4a` _Unknown_
