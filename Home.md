@@ -2,6 +2,7 @@
 
 * [ ] `0x04` Register (Register with PBX system)
 * [ ] `0x06` _Unknown_
+* [ ] `0x08` Register Decline
 * [ ] `0x20` Stimulus (Terminal control and terminal events)
 * [ ] `0x28` Alive-request
 * [ ] `0x2a` Alive-response
