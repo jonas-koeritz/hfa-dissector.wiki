@@ -40,3 +40,8 @@
 * [ ] `0x72` [Set menu item](Set Menu Item)
 * [ ] `0x7d` _Unknown_
 * [ ] `0x7e` _Unknown_
+
+### Processes and Message Flows
+
+* [X] [Initialization Phase]
+* [ ] [Registration Process]
