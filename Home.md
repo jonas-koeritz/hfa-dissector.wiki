@@ -1,23 +1,23 @@
 ### Message Types
 
-* [ ] `0x04` Register (Register with PBX system)
+* [ ] `0x04` [Register](Register) (Register with PBX system)
 * [ ] `0x06` _Unknown_
-* [ ] `0x08` Register Decline
-* [ ] `0x20` Stimulus (Terminal control and terminal events)
-* [ ] `0x28` Alive-request
-* [ ] `0x2a` Alive-response
-* [ ] `0x30` _Unknown_ (Codec Setup?)
-* [ ] `0x31` Payload control
+* [ ] `0x08` [Register Decline](Register Decline)
+* [ ] `0x20` [Stimulus](Stimulus) (Terminal control and terminal events)
+* [ ] `0x28` [Alive-request](Alive-Request)
+* [ ] `0x2a` [Alive-response](Alive-Response)
+* [ ] `0x30` [Codec capabilities](Codec Capabilities)
+* [ ] `0x31` [Payload control](Payload Control)
 
 ### Stimulus Messages
 
 * [ ] `0x01` Keymodule (Sidecar) control
-* [ ] `0x40` Key control (Physical keys and LEDs)
-* [X] `0x41` Hookswitch off-hook
-* [X] `0x42` Hookswitch on-hook
-* [X] `0x43` Set display
+* [ ] `0x40` [Key control](Key Control) (Physical keys and LEDs)
+* [X] `0x41` [Hookswitch off-hook](Hookswitch Off-Hook)
+* [X] `0x42` [Hookswitch on-hook](Hookswitch On-Hook)
+* [X] `0x43` [Set display](Set Display)
 * [ ] `0x46` _Unknown_
-* [X] `0x47` Set contrast
+* [X] `0x47` [Set contrast](Set Contrast)
 * [ ] `0x48` _Unknown_
 * [ ] `0x49` _Unknown_
 * [ ] `0x4a` _Unknown_
@@ -25,18 +25,18 @@
 * [ ] `0x4c` _Unknown_
 * [ ] `0x4d` _Unknown_
 * [ ] `0x53` _Unknown_
-* [ ] `0x54` Audio hardware control (Earpiece, speaker, etc.)
-* [X] `0x58` Start tone-generation
-* [X] `0x59` Stop tone-generation
-* [X] `0x5b` Set ringer volume
+* [ ] `0x54` [Audio hardware control](Audio Hardware Control) (Earpiece, speaker, etc.)
+* [X] `0x58` [Start tone-generation](Start Tone-Generation)
+* [X] `0x59` [Stop tone-generation](Stop Tone-Generation)
+* [X] `0x5b` [Set ringer volume](Set Ringer Volume)
 * [ ] `0x5c` _Unknown_
-* [X] `0x5e` Create menu
+* [X] `0x5e` [Create menu](Create Menu)
 * [ ] `0x5f` _Unknown_
-* [X] `0x60` Part number
-* [X] `0x6b` Set FPK text
-* [X] `0x6e` Switch FPK level
+* [X] `0x60` [Part number](Part Number)
+* [X] `0x6b` [Set FPK text](Set FPK Text)
+* [X] `0x6e` [Switch FPK level](Switch FPK Level)
 * [ ] `0x70` _Unknown_
 * [ ] `0x71` _Unknown_
-* [ ] `0x72` Set menu item
+* [ ] `0x72` [Set menu item](Set Menu Item)
 * [ ] `0x7d` _Unknown_
 * [ ] `0x7e` _Unknown_
