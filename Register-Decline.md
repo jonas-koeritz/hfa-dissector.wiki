@@ -1,0 +1,2 @@
+This message contains items in TLV (Type Length Value) format. The only observed item is `0x08` which seems to be some kind of cause code.
+Values of `0x90` and `0x9c` have been observed. `0x9c` seems to be "Authentication failed".
