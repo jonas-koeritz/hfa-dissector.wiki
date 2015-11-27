@@ -1,0 +1,3 @@
+The registration is started by the client after the [Initialization Phase](Initialisation Phase). The client sends a Register Message `0x04` containing registration data like subscriber number, a timestamp, a password hash and the clients software version. The timestamp will always be the timestamp sent to the client during the Initialization Phase, even if several seconds may have passed. For following registrations (in case of a negative response by the server) the Initialization Phase will be repeated.
+
+As the password hash changes with every try, the timestamp must be part of the hash. The 20 Bytes long hash indicates a hashing function like SHA-1 but the correct method to calculate the hash is still unknown.
