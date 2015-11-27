@@ -43,5 +43,5 @@
 
 ### Processes and Message Flows
 
-* [X] [Initialization Phase]
-* [ ] [Registration Process]
+* [X] [Initialization Phase](Initialization Phase)
+* [ ] [Registration](Registration Process)
