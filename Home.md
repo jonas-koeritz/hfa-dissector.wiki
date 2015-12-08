@@ -26,6 +26,8 @@
 * [ ] `0x4d` _Unknown_
 * [ ] `0x53` _Unknown_
 * [ ] `0x54` [Audio hardware control](Audio Hardware Control) (Earpiece, speaker, etc.)
+* [X] `0x55` [Start Ringer](Start Ringer)
+* [X] `0x56` [Stop Ringer](Stop Ringer)
 * [X] `0x58` [Start tone-generation](Start Tone-Generation)
 * [X] `0x59` [Stop tone-generation](Stop Tone-Generation)
 * [X] `0x5b` [Set ringer volume](Set Ringer Volume)
