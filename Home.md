@@ -20,7 +20,7 @@
 * [X] `0x47` [Set contrast](Set Contrast)
 * [ ] `0x48` _Unknown_
 * [ ] `0x49` _Unknown_
-* [ ] `0x4a` _Unknown_
+* [X] `0x4a` [Set Clock](Set Clock)
 * [ ] `0x4b` _Unknown_
 * [ ] `0x4c` _Unknown_
 * [ ] `0x4d` _Unknown_
